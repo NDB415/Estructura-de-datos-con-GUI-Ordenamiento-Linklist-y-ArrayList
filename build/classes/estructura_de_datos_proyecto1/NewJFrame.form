@@ -1,0 +1,1778 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jtab_Registro" min="-2" pref="1243" max="-2" attributes="0"/>
+              <EmptySpace max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="1" attributes="0">
+              <Component id="jtab_Registro" min="-2" pref="834" max="-2" attributes="0"/>
+              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JTabbedPane" name="jtab_Registro">
+
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout"/>
+      <SubComponents>
+        <Container class="javax.swing.JPanel" name="jPanel1">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Registro de Eventos">
+                <Property name="tabTitle" type="java.lang.String" value="Registro de Eventos"/>
+              </JTabbedPaneConstraints>
+            </Constraint>
+          </Constraints>
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace min="-2" pref="58" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="1" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="jLabel25" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jcb_Dia" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jcb_Anios" alignment="0" min="-2" pref="80" max="-2" attributes="0"/>
+                                  <Component id="jLabel26" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel17" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jcb_Mes" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel19" alignment="0" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                          </Group>
+                          <Component id="txt_id" alignment="1" min="-2" pref="81" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace min="-2" pref="228" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                          <Component id="jcb_Deporte" alignment="0" max="32767" attributes="0"/>
+                          <Component id="jLabel20" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jtxt_NombreCompeticion" alignment="0" max="32767" attributes="0"/>
+                          <Component id="jLabel21" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel22" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jcb_Hora" alignment="0" max="32767" attributes="0"/>
+                          <Component id="jLabel18" min="-2" max="-2" attributes="0"/>
+                          <Component id="jtxt_PaisCompeticion" alignment="0" min="-2" pref="174" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace max="32767" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Component id="jLabel23" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jtxt_EquipoA" alignment="0" min="-2" pref="148" max="-2" attributes="0"/>
+                          <Component id="jLabel24" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jtxt_EquipoB" alignment="0" min="-2" pref="148" max="-2" attributes="0"/>
+                          <Group type="102" alignment="0" attributes="0">
+                              <Component id="jbtn_Registrar1" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="134" max="-2" attributes="0"/>
+                              <Component id="jbtn_Salir1" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <EmptySpace min="-2" pref="200" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace pref="34" max="32767" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" alignment="1" attributes="0">
+                              <Component id="jScrollPane2" min="-2" pref="1179" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="30" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="1" attributes="0">
+                              <Component id="jLabel14" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="434" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="15" max="-2" attributes="0"/>
+                      <Component id="jLabel14" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace pref="37" max="32767" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" alignment="0" attributes="0">
+                              <Component id="jLabel25" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Component id="txt_id" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                              <Component id="jLabel26" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace max="-2" attributes="0"/>
+                              <Component id="jcb_Anios" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="separate" max="-2" attributes="0"/>
+                              <Component id="jLabel17" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Component id="jcb_Mes" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="separate" max="-2" attributes="0"/>
+                              <Component id="jLabel19" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="11" max="-2" attributes="0"/>
+                              <Component id="jcb_Dia" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="0" attributes="0">
+                              <Component id="jLabel18" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Component id="jcb_Hora" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                              <Component id="jLabel20" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="6" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="1" attributes="0">
+                                  <Component id="jcb_Deporte" min="-2" max="-2" attributes="0"/>
+                                  <Group type="102" alignment="1" attributes="0">
+                                      <Component id="jLabel23" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace max="-2" attributes="0"/>
+                                      <Component id="jtxt_EquipoA" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace min="62" pref="62" max="-2" attributes="0"/>
+                                  </Group>
+                                  <Group type="103" alignment="1" groupAlignment="0" attributes="0">
+                                      <Group type="102" alignment="0" attributes="0">
+                                          <EmptySpace min="22" pref="22" max="-2" attributes="0"/>
+                                          <Component id="jtxt_EquipoB" min="-2" max="-2" attributes="0"/>
+                                      </Group>
+                                      <Component id="jLabel24" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Component id="jLabel21" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Component id="jtxt_NombreCompeticion" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                              <Component id="jLabel22" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="3" attributes="0">
+                                  <Component id="jtxt_PaisCompeticion" alignment="3" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jbtn_Salir1" alignment="3" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jbtn_Registrar1" alignment="3" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                          </Group>
+                      </Group>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jScrollPane2" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="22" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JComboBox" name="jcb_Deporte">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="8">
+                    <StringItem index="0" value="Futbol."/>
+                    <StringItem index="1" value="Beisbol."/>
+                    <StringItem index="2" value="Voleibol."/>
+                    <StringItem index="3" value="Basquetbol."/>
+                    <StringItem index="4" value="Futbol Americano."/>
+                    <StringItem index="5" value="Balonmano."/>
+                    <StringItem index="6" value="Rugby."/>
+                    <StringItem index="7" value="Hockey. "/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txt_id">
+            </Component>
+            <Component class="javax.swing.JTextField" name="jtxt_NombreCompeticion">
+            </Component>
+            <Component class="javax.swing.JTextField" name="jtxt_PaisCompeticion">
+            </Component>
+            <Container class="javax.swing.JScrollPane" name="jScrollPane2">
+              <AuxValues>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+              </AuxValues>
+
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="tbl_tabla">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="0" rowCount="4"/>
+                    </Property>
+                    <Property name="columnModel" type="javax.swing.table.TableColumnModel" editor="org.netbeans.modules.form.editors2.TableColumnModelEditor">
+                      <TableColumnModel selectionModel="0"/>
+                    </Property>
+                    <Property name="tableHeader" type="javax.swing.table.JTableHeader" editor="org.netbeans.modules.form.editors2.JTableHeaderEditor">
+                      <TableHeader reorderingAllowed="true" resizingAllowed="true"/>
+                    </Property>
+                  </Properties>
+                  <Events>
+                    <EventHandler event="mouseClicked" listener="java.awt.event.MouseListener" parameters="java.awt.event.MouseEvent" handler="tbl_tablaMouseClicked"/>
+                  </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JTextField" name="jtxt_EquipoB">
+            </Component>
+            <Component class="javax.swing.JButton" name="jbtn_Registrar1">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Registrar"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jbtn_Registrar1ActionPerformed"/>
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="jbtn_Salir1">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Salir"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jbtn_Salir1ActionPerformed"/>
+              </Events>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel17">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Mes del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="jtxt_EquipoA">
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel18">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Hora del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel19">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="DIa del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel20">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Deporte"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel21">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Nombre de la competici&#xf3;n "/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel22">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Pais de la Competici&#xf3;n"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel23">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Equipo A"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel24">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Equipo B"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Anios">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="125">
+                    <StringItem index="0" value="1900"/>
+                    <StringItem index="1" value="1901"/>
+                    <StringItem index="2" value="1902"/>
+                    <StringItem index="3" value="1903"/>
+                    <StringItem index="4" value="1904"/>
+                    <StringItem index="5" value="1905"/>
+                    <StringItem index="6" value="1906"/>
+                    <StringItem index="7" value="1907"/>
+                    <StringItem index="8" value="1908"/>
+                    <StringItem index="9" value="1909"/>
+                    <StringItem index="10" value="1910"/>
+                    <StringItem index="11" value="1911"/>
+                    <StringItem index="12" value="1912"/>
+                    <StringItem index="13" value="1913"/>
+                    <StringItem index="14" value="1914"/>
+                    <StringItem index="15" value="1915"/>
+                    <StringItem index="16" value="1916"/>
+                    <StringItem index="17" value="1917"/>
+                    <StringItem index="18" value="1918"/>
+                    <StringItem index="19" value="1919"/>
+                    <StringItem index="20" value="1920"/>
+                    <StringItem index="21" value="1921"/>
+                    <StringItem index="22" value="1922"/>
+                    <StringItem index="23" value="1923"/>
+                    <StringItem index="24" value="1924"/>
+                    <StringItem index="25" value="1925"/>
+                    <StringItem index="26" value="1926"/>
+                    <StringItem index="27" value="1927"/>
+                    <StringItem index="28" value="1928"/>
+                    <StringItem index="29" value="1929"/>
+                    <StringItem index="30" value="1930"/>
+                    <StringItem index="31" value="1931"/>
+                    <StringItem index="32" value="1932"/>
+                    <StringItem index="33" value="1933"/>
+                    <StringItem index="34" value="1934"/>
+                    <StringItem index="35" value="1935"/>
+                    <StringItem index="36" value="1936"/>
+                    <StringItem index="37" value="1937"/>
+                    <StringItem index="38" value="1938"/>
+                    <StringItem index="39" value="1939"/>
+                    <StringItem index="40" value="1940"/>
+                    <StringItem index="41" value="1941"/>
+                    <StringItem index="42" value="1942"/>
+                    <StringItem index="43" value="1943"/>
+                    <StringItem index="44" value="1944"/>
+                    <StringItem index="45" value="1945"/>
+                    <StringItem index="46" value="1946"/>
+                    <StringItem index="47" value="1947"/>
+                    <StringItem index="48" value="1948"/>
+                    <StringItem index="49" value="1949"/>
+                    <StringItem index="50" value="1950"/>
+                    <StringItem index="51" value="1951"/>
+                    <StringItem index="52" value="1952"/>
+                    <StringItem index="53" value="1953"/>
+                    <StringItem index="54" value="1954"/>
+                    <StringItem index="55" value="1955"/>
+                    <StringItem index="56" value="1956"/>
+                    <StringItem index="57" value="1957"/>
+                    <StringItem index="58" value="1958"/>
+                    <StringItem index="59" value="1959"/>
+                    <StringItem index="60" value="1960"/>
+                    <StringItem index="61" value="1961"/>
+                    <StringItem index="62" value="1962"/>
+                    <StringItem index="63" value="1963"/>
+                    <StringItem index="64" value="1964"/>
+                    <StringItem index="65" value="1965"/>
+                    <StringItem index="66" value="1966"/>
+                    <StringItem index="67" value="1967"/>
+                    <StringItem index="68" value="1968"/>
+                    <StringItem index="69" value="1969"/>
+                    <StringItem index="70" value="1970"/>
+                    <StringItem index="71" value="1971"/>
+                    <StringItem index="72" value="1972"/>
+                    <StringItem index="73" value="1973"/>
+                    <StringItem index="74" value="1974"/>
+                    <StringItem index="75" value="1975"/>
+                    <StringItem index="76" value="1976"/>
+                    <StringItem index="77" value="1977"/>
+                    <StringItem index="78" value="1978"/>
+                    <StringItem index="79" value="1979"/>
+                    <StringItem index="80" value="1980"/>
+                    <StringItem index="81" value="1981"/>
+                    <StringItem index="82" value="1982"/>
+                    <StringItem index="83" value="1983"/>
+                    <StringItem index="84" value="1984"/>
+                    <StringItem index="85" value="1985"/>
+                    <StringItem index="86" value="1986"/>
+                    <StringItem index="87" value="1987"/>
+                    <StringItem index="88" value="1988"/>
+                    <StringItem index="89" value="1989"/>
+                    <StringItem index="90" value="1990"/>
+                    <StringItem index="91" value="1991"/>
+                    <StringItem index="92" value="1992"/>
+                    <StringItem index="93" value="1993"/>
+                    <StringItem index="94" value="1994"/>
+                    <StringItem index="95" value="1995"/>
+                    <StringItem index="96" value="1996"/>
+                    <StringItem index="97" value="1997"/>
+                    <StringItem index="98" value="1998"/>
+                    <StringItem index="99" value="1999"/>
+                    <StringItem index="100" value="2000"/>
+                    <StringItem index="101" value="2001"/>
+                    <StringItem index="102" value="2002"/>
+                    <StringItem index="103" value="2003"/>
+                    <StringItem index="104" value="2004"/>
+                    <StringItem index="105" value="2005"/>
+                    <StringItem index="106" value="2006"/>
+                    <StringItem index="107" value="2007"/>
+                    <StringItem index="108" value="2008"/>
+                    <StringItem index="109" value="2009"/>
+                    <StringItem index="110" value="2010"/>
+                    <StringItem index="111" value="2011"/>
+                    <StringItem index="112" value="2012"/>
+                    <StringItem index="113" value="2013"/>
+                    <StringItem index="114" value="2014"/>
+                    <StringItem index="115" value="2015"/>
+                    <StringItem index="116" value="2016"/>
+                    <StringItem index="117" value="2017"/>
+                    <StringItem index="118" value="2018"/>
+                    <StringItem index="119" value="2019"/>
+                    <StringItem index="120" value="2020"/>
+                    <StringItem index="121" value="2021"/>
+                    <StringItem index="122" value="2022"/>
+                    <StringItem index="123" value="2023"/>
+                    <StringItem index="124" value="2024"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jcb_AniosActionPerformed"/>
+              </Events>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Mes">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="12">
+                    <StringItem index="0" value="1"/>
+                    <StringItem index="1" value="2"/>
+                    <StringItem index="2" value="3"/>
+                    <StringItem index="3" value="4"/>
+                    <StringItem index="4" value="5"/>
+                    <StringItem index="5" value="6"/>
+                    <StringItem index="6" value="7"/>
+                    <StringItem index="7" value="8"/>
+                    <StringItem index="8" value="9"/>
+                    <StringItem index="9" value="10"/>
+                    <StringItem index="10" value="11"/>
+                    <StringItem index="11" value="12"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel25">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="ID Del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel26">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="A&#xf1;o del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Dia">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="31">
+                    <StringItem index="0" value="1"/>
+                    <StringItem index="1" value="2"/>
+                    <StringItem index="2" value="3"/>
+                    <StringItem index="3" value="4"/>
+                    <StringItem index="4" value="5"/>
+                    <StringItem index="5" value="6"/>
+                    <StringItem index="6" value="7"/>
+                    <StringItem index="7" value="8"/>
+                    <StringItem index="8" value="9"/>
+                    <StringItem index="9" value="10"/>
+                    <StringItem index="10" value="11"/>
+                    <StringItem index="11" value="12"/>
+                    <StringItem index="12" value="13"/>
+                    <StringItem index="13" value="14"/>
+                    <StringItem index="14" value="15"/>
+                    <StringItem index="15" value="16"/>
+                    <StringItem index="16" value="17"/>
+                    <StringItem index="17" value="18"/>
+                    <StringItem index="18" value="19"/>
+                    <StringItem index="19" value="20"/>
+                    <StringItem index="20" value="21"/>
+                    <StringItem index="21" value="22"/>
+                    <StringItem index="22" value="23"/>
+                    <StringItem index="23" value="24"/>
+                    <StringItem index="24" value="25"/>
+                    <StringItem index="25" value="26"/>
+                    <StringItem index="26" value="27"/>
+                    <StringItem index="27" value="28"/>
+                    <StringItem index="28" value="29"/>
+                    <StringItem index="29" value="30"/>
+                    <StringItem index="30" value="31"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Hora">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="48">
+                    <StringItem index="0" value="00:00"/>
+                    <StringItem index="1" value="00:30"/>
+                    <StringItem index="2" value="01:00"/>
+                    <StringItem index="3" value="01:30"/>
+                    <StringItem index="4" value="02:00"/>
+                    <StringItem index="5" value="02:30"/>
+                    <StringItem index="6" value="03:00"/>
+                    <StringItem index="7" value="03:30"/>
+                    <StringItem index="8" value="04:00"/>
+                    <StringItem index="9" value="04:30"/>
+                    <StringItem index="10" value="05:00"/>
+                    <StringItem index="11" value="05:30"/>
+                    <StringItem index="12" value="06:00"/>
+                    <StringItem index="13" value="06:30"/>
+                    <StringItem index="14" value="07:00"/>
+                    <StringItem index="15" value="07:30"/>
+                    <StringItem index="16" value="08:00"/>
+                    <StringItem index="17" value="08:30"/>
+                    <StringItem index="18" value="09:00"/>
+                    <StringItem index="19" value="09:30"/>
+                    <StringItem index="20" value="10:00"/>
+                    <StringItem index="21" value="10:30"/>
+                    <StringItem index="22" value="11:00"/>
+                    <StringItem index="23" value="11:30"/>
+                    <StringItem index="24" value="12:00"/>
+                    <StringItem index="25" value="12:30"/>
+                    <StringItem index="26" value="13:00"/>
+                    <StringItem index="27" value="13:30"/>
+                    <StringItem index="28" value="14:00"/>
+                    <StringItem index="29" value="14:30"/>
+                    <StringItem index="30" value="15:00"/>
+                    <StringItem index="31" value="15:30"/>
+                    <StringItem index="32" value="16:00"/>
+                    <StringItem index="33" value="16:30"/>
+                    <StringItem index="34" value="17:00"/>
+                    <StringItem index="35" value="17:30"/>
+                    <StringItem index="36" value="18:00"/>
+                    <StringItem index="37" value="18:30"/>
+                    <StringItem index="38" value="19:00"/>
+                    <StringItem index="39" value="19:30"/>
+                    <StringItem index="40" value="20:00"/>
+                    <StringItem index="41" value="20:30"/>
+                    <StringItem index="42" value="21:00"/>
+                    <StringItem index="43" value="21:30"/>
+                    <StringItem index="44" value="22:00"/>
+                    <StringItem index="45" value="22:30"/>
+                    <StringItem index="46" value="23:00"/>
+                    <StringItem index="47" value="23:30"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel14">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="48" style="0"/>
+                </Property>
+                <Property name="text" type="java.lang.String" value="Registro de Eventos"/>
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="jPanel2">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Listado de Eventos">
+                <Property name="tabTitle" type="java.lang.String" value="Listado de Eventos"/>
+              </JTabbedPaneConstraints>
+            </Constraint>
+          </Constraints>
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" attributes="0">
+                              <EmptySpace min="-2" pref="23" max="-2" attributes="0"/>
+                              <Component id="jScrollPane4" min="-2" pref="1197" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="412" max="-2" attributes="0"/>
+                              <Component id="jLabel7" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <EmptySpace pref="23" max="32767" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace min="-2" pref="19" max="-2" attributes="0"/>
+                      <Component id="jLabel7" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jScrollPane4" min="-2" pref="670" max="-2" attributes="0"/>
+                      <EmptySpace pref="28" max="32767" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JScrollPane" name="jScrollPane4">
+              <AuxValues>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+              </AuxValues>
+
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="jtableLE">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="0" rowCount="4"/>
+                    </Property>
+                    <Property name="columnModel" type="javax.swing.table.TableColumnModel" editor="org.netbeans.modules.form.editors2.TableColumnModelEditor">
+                      <TableColumnModel selectionModel="0"/>
+                    </Property>
+                    <Property name="tableHeader" type="javax.swing.table.JTableHeader" editor="org.netbeans.modules.form.editors2.JTableHeaderEditor">
+                      <TableHeader reorderingAllowed="true" resizingAllowed="true"/>
+                    </Property>
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JLabel" name="jLabel7">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="48" style="0"/>
+                </Property>
+                <Property name="text" type="java.lang.String" value="Todos los Eventos "/>
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="jPanel3">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Busqueda y Edicion">
+                <Property name="tabTitle" type="java.lang.String" value="Busqueda y Edicion"/>
+              </JTabbedPaneConstraints>
+            </Constraint>
+          </Constraints>
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <EmptySpace min="-2" pref="49" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="1" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="jLabel29" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jcb_Dia1" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jcb_Anios1" alignment="0" min="-2" pref="80" max="-2" attributes="0"/>
+                                  <Component id="jLabel30" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel28" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jcb_Mes1" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel32" alignment="0" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                          </Group>
+                          <Component id="txt_id1" alignment="1" min="-2" pref="81" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace min="-2" pref="319" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                          <Component id="jcb_Deporte1" alignment="0" max="32767" attributes="0"/>
+                          <Component id="jLabel33" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jtxt_NombreCompeticion1" alignment="0" max="32767" attributes="0"/>
+                          <Component id="jLabel34" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel35" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jcb_Hora1" alignment="0" max="32767" attributes="0"/>
+                          <Component id="jLabel31" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jtxt_PaisCompeticion1" alignment="0" min="-2" pref="174" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace max="32767" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Component id="jLabel36" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jtxt_EquipoA1" alignment="0" min="-2" pref="148" max="-2" attributes="0"/>
+                          <Component id="jLabel27" alignment="0" min="-2" max="-2" attributes="0"/>
+                          <Component id="jtxt_EquipoB1" alignment="0" min="-2" pref="148" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace min="-2" pref="179" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" attributes="0">
+                              <EmptySpace min="-2" pref="352" max="-2" attributes="0"/>
+                              <Component id="jbtn_editar" min="-2" pref="154" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="204" max="-2" attributes="0"/>
+                              <Component id="jbtn_Eliminar" min="-2" pref="154" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="15" max="-2" attributes="0"/>
+                              <Component id="jScrollPane1" min="-2" pref="1211" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <EmptySpace pref="17" max="32767" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace min="-2" pref="19" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="6" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="1" attributes="0">
+                                  <Component id="jcb_Deporte1" alignment="1" min="-2" max="-2" attributes="0"/>
+                                  <Group type="102" attributes="0">
+                                      <Component id="jLabel36" min="-2" max="-2" attributes="0"/>
+                                      <Group type="103" groupAlignment="0" attributes="0">
+                                          <Group type="102" alignment="0" attributes="0">
+                                              <EmptySpace max="32767" attributes="0"/>
+                                              <Component id="jLabel27" min="-2" max="-2" attributes="0"/>
+                                              <EmptySpace min="-2" pref="28" max="-2" attributes="0"/>
+                                          </Group>
+                                          <Group type="102" alignment="0" attributes="0">
+                                              <EmptySpace max="-2" attributes="0"/>
+                                              <Group type="103" groupAlignment="0" attributes="0">
+                                                  <Group type="102" attributes="0">
+                                                      <EmptySpace min="-2" pref="62" max="-2" attributes="0"/>
+                                                      <Component id="jtxt_EquipoB1" min="-2" max="-2" attributes="0"/>
+                                                  </Group>
+                                                  <Component id="jtxt_EquipoA1" min="-2" max="-2" attributes="0"/>
+                                              </Group>
+                                          </Group>
+                                      </Group>
+                                  </Group>
+                              </Group>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Component id="jLabel34" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Component id="jtxt_NombreCompeticion1" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                              <Component id="jLabel35" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                              <Component id="jtxt_PaisCompeticion1" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace pref="64" max="32767" attributes="0"/>
+                          </Group>
+                          <Group type="102" attributes="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Group type="102" attributes="0">
+                                      <Component id="jLabel29" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                                      <Component id="txt_id1" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                                      <Component id="jLabel30" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace max="-2" attributes="0"/>
+                                      <Component id="jcb_Anios1" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                                      <Component id="jLabel28" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                                      <Component id="jcb_Mes1" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                                      <Component id="jLabel32" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace min="-2" pref="11" max="-2" attributes="0"/>
+                                      <Component id="jcb_Dia1" min="-2" max="-2" attributes="0"/>
+                                  </Group>
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <Component id="jLabel31" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                                      <Component id="jcb_Hora1" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                                      <Component id="jLabel33" min="-2" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                              <EmptySpace max="32767" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jbtn_editar" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jbtn_Eliminar" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jScrollPane1" min="-2" pref="435" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JScrollPane" name="jScrollPane1">
+              <AuxValues>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+              </AuxValues>
+
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="jtableBE">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="0" rowCount="4"/>
+                    </Property>
+                    <Property name="columnModel" type="javax.swing.table.TableColumnModel" editor="org.netbeans.modules.form.editors2.TableColumnModelEditor">
+                      <TableColumnModel selectionModel="0"/>
+                    </Property>
+                    <Property name="tableHeader" type="javax.swing.table.JTableHeader" editor="org.netbeans.modules.form.editors2.JTableHeaderEditor">
+                      <TableHeader reorderingAllowed="true" resizingAllowed="true"/>
+                    </Property>
+                  </Properties>
+                  <Events>
+                    <EventHandler event="mouseClicked" listener="java.awt.event.MouseListener" parameters="java.awt.event.MouseEvent" handler="jtableBEMouseClicked"/>
+                  </Events>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JButton" name="jbtn_editar">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Editar"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jbtn_editarActionPerformed"/>
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="jbtn_Eliminar">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Eliminar"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jbtn_EliminarActionPerformed"/>
+              </Events>
+            </Component>
+            <Component class="javax.swing.JTextField" name="jtxt_EquipoB1">
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel27">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Equipo B"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Anios1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="125">
+                    <StringItem index="0" value="1900"/>
+                    <StringItem index="1" value="1901"/>
+                    <StringItem index="2" value="1902"/>
+                    <StringItem index="3" value="1903"/>
+                    <StringItem index="4" value="1904"/>
+                    <StringItem index="5" value="1905"/>
+                    <StringItem index="6" value="1906"/>
+                    <StringItem index="7" value="1907"/>
+                    <StringItem index="8" value="1908"/>
+                    <StringItem index="9" value="1909"/>
+                    <StringItem index="10" value="1910"/>
+                    <StringItem index="11" value="1911"/>
+                    <StringItem index="12" value="1912"/>
+                    <StringItem index="13" value="1913"/>
+                    <StringItem index="14" value="1914"/>
+                    <StringItem index="15" value="1915"/>
+                    <StringItem index="16" value="1916"/>
+                    <StringItem index="17" value="1917"/>
+                    <StringItem index="18" value="1918"/>
+                    <StringItem index="19" value="1919"/>
+                    <StringItem index="20" value="1920"/>
+                    <StringItem index="21" value="1921"/>
+                    <StringItem index="22" value="1922"/>
+                    <StringItem index="23" value="1923"/>
+                    <StringItem index="24" value="1924"/>
+                    <StringItem index="25" value="1925"/>
+                    <StringItem index="26" value="1926"/>
+                    <StringItem index="27" value="1927"/>
+                    <StringItem index="28" value="1928"/>
+                    <StringItem index="29" value="1929"/>
+                    <StringItem index="30" value="1930"/>
+                    <StringItem index="31" value="1931"/>
+                    <StringItem index="32" value="1932"/>
+                    <StringItem index="33" value="1933"/>
+                    <StringItem index="34" value="1934"/>
+                    <StringItem index="35" value="1935"/>
+                    <StringItem index="36" value="1936"/>
+                    <StringItem index="37" value="1937"/>
+                    <StringItem index="38" value="1938"/>
+                    <StringItem index="39" value="1939"/>
+                    <StringItem index="40" value="1940"/>
+                    <StringItem index="41" value="1941"/>
+                    <StringItem index="42" value="1942"/>
+                    <StringItem index="43" value="1943"/>
+                    <StringItem index="44" value="1944"/>
+                    <StringItem index="45" value="1945"/>
+                    <StringItem index="46" value="1946"/>
+                    <StringItem index="47" value="1947"/>
+                    <StringItem index="48" value="1948"/>
+                    <StringItem index="49" value="1949"/>
+                    <StringItem index="50" value="1950"/>
+                    <StringItem index="51" value="1951"/>
+                    <StringItem index="52" value="1952"/>
+                    <StringItem index="53" value="1953"/>
+                    <StringItem index="54" value="1954"/>
+                    <StringItem index="55" value="1955"/>
+                    <StringItem index="56" value="1956"/>
+                    <StringItem index="57" value="1957"/>
+                    <StringItem index="58" value="1958"/>
+                    <StringItem index="59" value="1959"/>
+                    <StringItem index="60" value="1960"/>
+                    <StringItem index="61" value="1961"/>
+                    <StringItem index="62" value="1962"/>
+                    <StringItem index="63" value="1963"/>
+                    <StringItem index="64" value="1964"/>
+                    <StringItem index="65" value="1965"/>
+                    <StringItem index="66" value="1966"/>
+                    <StringItem index="67" value="1967"/>
+                    <StringItem index="68" value="1968"/>
+                    <StringItem index="69" value="1969"/>
+                    <StringItem index="70" value="1970"/>
+                    <StringItem index="71" value="1971"/>
+                    <StringItem index="72" value="1972"/>
+                    <StringItem index="73" value="1973"/>
+                    <StringItem index="74" value="1974"/>
+                    <StringItem index="75" value="1975"/>
+                    <StringItem index="76" value="1976"/>
+                    <StringItem index="77" value="1977"/>
+                    <StringItem index="78" value="1978"/>
+                    <StringItem index="79" value="1979"/>
+                    <StringItem index="80" value="1980"/>
+                    <StringItem index="81" value="1981"/>
+                    <StringItem index="82" value="1982"/>
+                    <StringItem index="83" value="1983"/>
+                    <StringItem index="84" value="1984"/>
+                    <StringItem index="85" value="1985"/>
+                    <StringItem index="86" value="1986"/>
+                    <StringItem index="87" value="1987"/>
+                    <StringItem index="88" value="1988"/>
+                    <StringItem index="89" value="1989"/>
+                    <StringItem index="90" value="1990"/>
+                    <StringItem index="91" value="1991"/>
+                    <StringItem index="92" value="1992"/>
+                    <StringItem index="93" value="1993"/>
+                    <StringItem index="94" value="1994"/>
+                    <StringItem index="95" value="1995"/>
+                    <StringItem index="96" value="1996"/>
+                    <StringItem index="97" value="1997"/>
+                    <StringItem index="98" value="1998"/>
+                    <StringItem index="99" value="1999"/>
+                    <StringItem index="100" value="2000"/>
+                    <StringItem index="101" value="2001"/>
+                    <StringItem index="102" value="2002"/>
+                    <StringItem index="103" value="2003"/>
+                    <StringItem index="104" value="2004"/>
+                    <StringItem index="105" value="2005"/>
+                    <StringItem index="106" value="2006"/>
+                    <StringItem index="107" value="2007"/>
+                    <StringItem index="108" value="2008"/>
+                    <StringItem index="109" value="2009"/>
+                    <StringItem index="110" value="2010"/>
+                    <StringItem index="111" value="2011"/>
+                    <StringItem index="112" value="2012"/>
+                    <StringItem index="113" value="2013"/>
+                    <StringItem index="114" value="2014"/>
+                    <StringItem index="115" value="2015"/>
+                    <StringItem index="116" value="2016"/>
+                    <StringItem index="117" value="2017"/>
+                    <StringItem index="118" value="2018"/>
+                    <StringItem index="119" value="2019"/>
+                    <StringItem index="120" value="2020"/>
+                    <StringItem index="121" value="2021"/>
+                    <StringItem index="122" value="2022"/>
+                    <StringItem index="123" value="2023"/>
+                    <StringItem index="124" value="2024"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jcb_Anios1ActionPerformed"/>
+              </Events>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Mes1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="12">
+                    <StringItem index="0" value="1"/>
+                    <StringItem index="1" value="2"/>
+                    <StringItem index="2" value="3"/>
+                    <StringItem index="3" value="4"/>
+                    <StringItem index="4" value="5"/>
+                    <StringItem index="5" value="6"/>
+                    <StringItem index="6" value="7"/>
+                    <StringItem index="7" value="8"/>
+                    <StringItem index="8" value="9"/>
+                    <StringItem index="9" value="10"/>
+                    <StringItem index="10" value="11"/>
+                    <StringItem index="11" value="12"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel28">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Mes del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel29">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="ID Del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="jtxt_EquipoA1">
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel30">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="A&#xf1;o del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel31">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Hora del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Dia1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="31">
+                    <StringItem index="0" value="1"/>
+                    <StringItem index="1" value="2"/>
+                    <StringItem index="2" value="3"/>
+                    <StringItem index="3" value="4"/>
+                    <StringItem index="4" value="5"/>
+                    <StringItem index="5" value="6"/>
+                    <StringItem index="6" value="7"/>
+                    <StringItem index="7" value="8"/>
+                    <StringItem index="8" value="9"/>
+                    <StringItem index="9" value="10"/>
+                    <StringItem index="10" value="11"/>
+                    <StringItem index="11" value="12"/>
+                    <StringItem index="12" value="13"/>
+                    <StringItem index="13" value="14"/>
+                    <StringItem index="14" value="15"/>
+                    <StringItem index="15" value="16"/>
+                    <StringItem index="16" value="17"/>
+                    <StringItem index="17" value="18"/>
+                    <StringItem index="18" value="19"/>
+                    <StringItem index="19" value="20"/>
+                    <StringItem index="20" value="21"/>
+                    <StringItem index="21" value="22"/>
+                    <StringItem index="22" value="23"/>
+                    <StringItem index="23" value="24"/>
+                    <StringItem index="24" value="25"/>
+                    <StringItem index="25" value="26"/>
+                    <StringItem index="26" value="27"/>
+                    <StringItem index="27" value="28"/>
+                    <StringItem index="28" value="29"/>
+                    <StringItem index="29" value="30"/>
+                    <StringItem index="30" value="31"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel32">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="DIa del Evento"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Hora1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="48">
+                    <StringItem index="0" value="00:00"/>
+                    <StringItem index="1" value="00:30"/>
+                    <StringItem index="2" value="01:00"/>
+                    <StringItem index="3" value="01:30"/>
+                    <StringItem index="4" value="02:00"/>
+                    <StringItem index="5" value="02:30"/>
+                    <StringItem index="6" value="03:00"/>
+                    <StringItem index="7" value="03:30"/>
+                    <StringItem index="8" value="04:00"/>
+                    <StringItem index="9" value="04:30"/>
+                    <StringItem index="10" value="05:00"/>
+                    <StringItem index="11" value="05:30"/>
+                    <StringItem index="12" value="06:00"/>
+                    <StringItem index="13" value="06:30"/>
+                    <StringItem index="14" value="07:00"/>
+                    <StringItem index="15" value="07:30"/>
+                    <StringItem index="16" value="08:00"/>
+                    <StringItem index="17" value="08:30"/>
+                    <StringItem index="18" value="09:00"/>
+                    <StringItem index="19" value="09:30"/>
+                    <StringItem index="20" value="10:00"/>
+                    <StringItem index="21" value="10:30"/>
+                    <StringItem index="22" value="11:00"/>
+                    <StringItem index="23" value="11:30"/>
+                    <StringItem index="24" value="12:00"/>
+                    <StringItem index="25" value="12:30"/>
+                    <StringItem index="26" value="13:00"/>
+                    <StringItem index="27" value="13:30"/>
+                    <StringItem index="28" value="14:00"/>
+                    <StringItem index="29" value="14:30"/>
+                    <StringItem index="30" value="15:00"/>
+                    <StringItem index="31" value="15:30"/>
+                    <StringItem index="32" value="16:00"/>
+                    <StringItem index="33" value="16:30"/>
+                    <StringItem index="34" value="17:00"/>
+                    <StringItem index="35" value="17:30"/>
+                    <StringItem index="36" value="18:00"/>
+                    <StringItem index="37" value="18:30"/>
+                    <StringItem index="38" value="19:00"/>
+                    <StringItem index="39" value="19:30"/>
+                    <StringItem index="40" value="20:00"/>
+                    <StringItem index="41" value="20:30"/>
+                    <StringItem index="42" value="21:00"/>
+                    <StringItem index="43" value="21:30"/>
+                    <StringItem index="44" value="22:00"/>
+                    <StringItem index="45" value="22:30"/>
+                    <StringItem index="46" value="23:00"/>
+                    <StringItem index="47" value="23:30"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel33">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Deporte"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel34">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Nombre de la competici&#xf3;n "/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_Deporte1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="8">
+                    <StringItem index="0" value="Futbol."/>
+                    <StringItem index="1" value="Beisbol."/>
+                    <StringItem index="2" value="Voleibol."/>
+                    <StringItem index="3" value="Basquetbol."/>
+                    <StringItem index="4" value="Futbol Americano."/>
+                    <StringItem index="5" value="Balonmano."/>
+                    <StringItem index="6" value="Rugby."/>
+                    <StringItem index="7" value="Hockey. "/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txt_id1">
+            </Component>
+            <Component class="javax.swing.JTextField" name="jtxt_NombreCompeticion1">
+            </Component>
+            <Component class="javax.swing.JTextField" name="jtxt_PaisCompeticion1">
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel35">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Pais de la Competici&#xf3;n"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel36">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Equipo A"/>
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="jPanel4">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Lista de eventos deportivos">
+                <Property name="tabTitle" type="java.lang.String" value="Lista de eventos deportivos"/>
+              </JTabbedPaneConstraints>
+            </Constraint>
+          </Constraints>
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace min="0" pref="42" max="32767" attributes="0"/>
+                      <Component id="jScrollPane3" min="-2" pref="1166" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="35" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" attributes="0">
+                              <EmptySpace min="-2" pref="308" max="-2" attributes="0"/>
+                              <Component id="jLabel15" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="219" max="-2" attributes="0"/>
+                              <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="655" max="-2" attributes="0"/>
+                              <Component id="jLabel2" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <EmptySpace max="32767" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="133" max="-2" attributes="0"/>
+                      <Component id="jbtn_seleccionequipoa" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="58" max="-2" attributes="0"/>
+                      <Component id="jbtn_quicksortequipoa" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace max="32767" attributes="0"/>
+                      <Component id="jbtn_seleccionequipob" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="37" max="-2" attributes="0"/>
+                      <Component id="jbtn_quicksortequipob" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="206" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="19" max="-2" attributes="0"/>
+                      <Component id="jLabel15" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="43" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel1" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel2" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace pref="61" max="32767" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jbtn_seleccionequipoa" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jbtn_quicksortequipoa" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jbtn_seleccionequipob" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jbtn_quicksortequipob" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jScrollPane3" min="-2" pref="525" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="30" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JScrollPane" name="jScrollPane3">
+              <AuxValues>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+              </AuxValues>
+
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="jtableED">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="0" rowCount="4"/>
+                    </Property>
+                    <Property name="columnModel" type="javax.swing.table.TableColumnModel" editor="org.netbeans.modules.form.editors2.TableColumnModelEditor">
+                      <TableColumnModel selectionModel="0"/>
+                    </Property>
+                    <Property name="tableHeader" type="javax.swing.table.JTableHeader" editor="org.netbeans.modules.form.editors2.JTableHeaderEditor">
+                      <TableHeader reorderingAllowed="true" resizingAllowed="true"/>
+                    </Property>
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JLabel" name="jLabel15">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="48" style="0"/>
+                </Property>
+                <Property name="text" type="java.lang.String" value="Lista de Eventos Deportivos"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel1">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Equipo A"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel2">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Equipo B"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JButton" name="jbtn_seleccionequipoa">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Seleccion"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jbtn_seleccionequipoaActionPerformed"/>
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="jbtn_quicksortequipoa">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Quicksort"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jbtn_quicksortequipoaActionPerformed"/>
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="jbtn_seleccionequipob">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Seleccion"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jbtn_seleccionequipobActionPerformed"/>
+              </Events>
+            </Component>
+            <Component class="javax.swing.JButton" name="jbtn_quicksortequipob">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Quicksort"/>
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jbtn_quicksortequipobActionPerformed"/>
+              </Events>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="jPanel5">
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout" value="org.netbeans.modules.form.compat2.layouts.support.JTabbedPaneSupportLayout$JTabbedPaneConstraintsDescription">
+              <JTabbedPaneConstraints tabName="Comparaci&#xf3;n de valores">
+                <Property name="tabTitle" type="java.lang.String" value="Comparaci&#xf3;n de valores"/>
+              </JTabbedPaneConstraints>
+            </Constraint>
+          </Constraints>
+
+          <Layout>
+            <DimensionLayout dim="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" attributes="0">
+                              <EmptySpace min="-2" pref="325" max="-2" attributes="0"/>
+                              <Component id="jLabel16" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="455" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Group type="103" alignment="0" groupAlignment="1" attributes="0">
+                                      <Component id="jLabel13" min="-2" max="-2" attributes="0"/>
+                                      <Group type="102" alignment="1" attributes="0">
+                                          <Component id="jLabel9" min="-2" max="-2" attributes="0"/>
+                                          <EmptySpace min="-2" pref="184" max="-2" attributes="0"/>
+                                          <Component id="jLabel11" min="-2" max="-2" attributes="0"/>
+                                      </Group>
+                                  </Group>
+                                  <Group type="103" alignment="0" groupAlignment="1" max="-2" attributes="0">
+                                      <Group type="102" alignment="1" attributes="0">
+                                          <Component id="jcb_añoBE1" min="-2" pref="119" max="-2" attributes="0"/>
+                                          <EmptySpace min="-2" pref="87" max="-2" attributes="0"/>
+                                          <Component id="jcb_mesBE1" max="32767" attributes="0"/>
+                                      </Group>
+                                      <Group type="102" alignment="1" attributes="0">
+                                          <Group type="103" groupAlignment="0" attributes="0">
+                                              <Component id="jcb_horainicioBE1" alignment="0" min="-2" pref="119" max="-2" attributes="0"/>
+                                              <Component id="jLabel10" alignment="0" min="-2" max="-2" attributes="0"/>
+                                          </Group>
+                                          <EmptySpace min="-2" pref="87" max="-2" attributes="0"/>
+                                          <Group type="103" groupAlignment="0" attributes="0">
+                                              <Component id="jLabel12" alignment="0" min="-2" max="-2" attributes="0"/>
+                                              <Component id="jcb_horafinalBE1" alignment="0" min="-2" pref="119" max="-2" attributes="0"/>
+                                          </Group>
+                                      </Group>
+                                  </Group>
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <EmptySpace min="-2" pref="57" max="-2" attributes="0"/>
+                                      <Component id="jLabel8" min="-2" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                          </Group>
+                      </Group>
+                      <EmptySpace max="32767" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace min="0" pref="46" max="32767" attributes="0"/>
+                      <Component id="jScrollPane5" min="-2" pref="1159" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="38" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+            <DimensionLayout dim="1">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Component id="jLabel16" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jLabel13" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel9" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel11" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jcb_añoBE1" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jcb_mesBE1" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jLabel8" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel12" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel10" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jcb_horainicioBE1" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jcb_horafinalBE1" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jScrollPane5" min="-2" pref="500" max="-2" attributes="0"/>
+                      <EmptySpace pref="19" max="32767" attributes="0"/>
+                  </Group>
+              </Group>
+            </DimensionLayout>
+          </Layout>
+          <SubComponents>
+            <Container class="javax.swing.JScrollPane" name="jScrollPane5">
+              <AuxValues>
+                <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+              </AuxValues>
+
+              <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+              <SubComponents>
+                <Component class="javax.swing.JTable" name="jtableCV">
+                  <Properties>
+                    <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                      <Table columnCount="0" rowCount="4"/>
+                    </Property>
+                    <Property name="columnModel" type="javax.swing.table.TableColumnModel" editor="org.netbeans.modules.form.editors2.TableColumnModelEditor">
+                      <TableColumnModel selectionModel="0"/>
+                    </Property>
+                    <Property name="tableHeader" type="javax.swing.table.JTableHeader" editor="org.netbeans.modules.form.editors2.JTableHeaderEditor">
+                      <TableHeader reorderingAllowed="true" resizingAllowed="true"/>
+                    </Property>
+                  </Properties>
+                </Component>
+              </SubComponents>
+            </Container>
+            <Component class="javax.swing.JComboBox" name="jcb_horafinalBE1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="48">
+                    <StringItem index="0" value="00:00"/>
+                    <StringItem index="1" value="00:30"/>
+                    <StringItem index="2" value="01:00"/>
+                    <StringItem index="3" value="01:30"/>
+                    <StringItem index="4" value="02:00"/>
+                    <StringItem index="5" value="02:30"/>
+                    <StringItem index="6" value="03:00"/>
+                    <StringItem index="7" value="03:30"/>
+                    <StringItem index="8" value="04:00"/>
+                    <StringItem index="9" value="04:30"/>
+                    <StringItem index="10" value="05:00"/>
+                    <StringItem index="11" value="05:30"/>
+                    <StringItem index="12" value="06:00"/>
+                    <StringItem index="13" value="06:30"/>
+                    <StringItem index="14" value="07:00"/>
+                    <StringItem index="15" value="07:30"/>
+                    <StringItem index="16" value="08:00"/>
+                    <StringItem index="17" value="08:30"/>
+                    <StringItem index="18" value="09:00"/>
+                    <StringItem index="19" value="09:30"/>
+                    <StringItem index="20" value="10:00"/>
+                    <StringItem index="21" value="10:30"/>
+                    <StringItem index="22" value="11:00"/>
+                    <StringItem index="23" value="11:30"/>
+                    <StringItem index="24" value="12:00"/>
+                    <StringItem index="25" value="12:30"/>
+                    <StringItem index="26" value="13:00"/>
+                    <StringItem index="27" value="13:30"/>
+                    <StringItem index="28" value="14:00"/>
+                    <StringItem index="29" value="14:30"/>
+                    <StringItem index="30" value="15:00"/>
+                    <StringItem index="31" value="15:30"/>
+                    <StringItem index="32" value="16:00"/>
+                    <StringItem index="33" value="16:30"/>
+                    <StringItem index="34" value="17:00"/>
+                    <StringItem index="35" value="17:30"/>
+                    <StringItem index="36" value="18:00"/>
+                    <StringItem index="37" value="18:30"/>
+                    <StringItem index="38" value="19:00"/>
+                    <StringItem index="39" value="19:30"/>
+                    <StringItem index="40" value="20:00"/>
+                    <StringItem index="41" value="20:30"/>
+                    <StringItem index="42" value="21:00"/>
+                    <StringItem index="43" value="21:30"/>
+                    <StringItem index="44" value="22:00"/>
+                    <StringItem index="45" value="22:30"/>
+                    <StringItem index="46" value="23:00"/>
+                    <StringItem index="47" value="23:30"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel8">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Filtrado de Datos por rango de Horas"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel9">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="A&#xf1;o"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel10">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Rango Hora Inicio"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel11">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Mes"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel12">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Rango Hora final"/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_a&#xf1;oBE1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="125">
+                    <StringItem index="0" value="1900"/>
+                    <StringItem index="1" value="1901"/>
+                    <StringItem index="2" value="1902"/>
+                    <StringItem index="3" value="1903"/>
+                    <StringItem index="4" value="1904"/>
+                    <StringItem index="5" value="1905"/>
+                    <StringItem index="6" value="1906"/>
+                    <StringItem index="7" value="1907"/>
+                    <StringItem index="8" value="1908"/>
+                    <StringItem index="9" value="1909"/>
+                    <StringItem index="10" value="1910"/>
+                    <StringItem index="11" value="1911"/>
+                    <StringItem index="12" value="1912"/>
+                    <StringItem index="13" value="1913"/>
+                    <StringItem index="14" value="1914"/>
+                    <StringItem index="15" value="1915"/>
+                    <StringItem index="16" value="1916"/>
+                    <StringItem index="17" value="1917"/>
+                    <StringItem index="18" value="1918"/>
+                    <StringItem index="19" value="1919"/>
+                    <StringItem index="20" value="1920"/>
+                    <StringItem index="21" value="1921"/>
+                    <StringItem index="22" value="1922"/>
+                    <StringItem index="23" value="1923"/>
+                    <StringItem index="24" value="1924"/>
+                    <StringItem index="25" value="1925"/>
+                    <StringItem index="26" value="1926"/>
+                    <StringItem index="27" value="1927"/>
+                    <StringItem index="28" value="1928"/>
+                    <StringItem index="29" value="1929"/>
+                    <StringItem index="30" value="1930"/>
+                    <StringItem index="31" value="1931"/>
+                    <StringItem index="32" value="1932"/>
+                    <StringItem index="33" value="1933"/>
+                    <StringItem index="34" value="1934"/>
+                    <StringItem index="35" value="1935"/>
+                    <StringItem index="36" value="1936"/>
+                    <StringItem index="37" value="1937"/>
+                    <StringItem index="38" value="1938"/>
+                    <StringItem index="39" value="1939"/>
+                    <StringItem index="40" value="1940"/>
+                    <StringItem index="41" value="1941"/>
+                    <StringItem index="42" value="1942"/>
+                    <StringItem index="43" value="1943"/>
+                    <StringItem index="44" value="1944"/>
+                    <StringItem index="45" value="1945"/>
+                    <StringItem index="46" value="1946"/>
+                    <StringItem index="47" value="1947"/>
+                    <StringItem index="48" value="1948"/>
+                    <StringItem index="49" value="1949"/>
+                    <StringItem index="50" value="1950"/>
+                    <StringItem index="51" value="1951"/>
+                    <StringItem index="52" value="1952"/>
+                    <StringItem index="53" value="1953"/>
+                    <StringItem index="54" value="1954"/>
+                    <StringItem index="55" value="1955"/>
+                    <StringItem index="56" value="1956"/>
+                    <StringItem index="57" value="1957"/>
+                    <StringItem index="58" value="1958"/>
+                    <StringItem index="59" value="1959"/>
+                    <StringItem index="60" value="1960"/>
+                    <StringItem index="61" value="1961"/>
+                    <StringItem index="62" value="1962"/>
+                    <StringItem index="63" value="1963"/>
+                    <StringItem index="64" value="1964"/>
+                    <StringItem index="65" value="1965"/>
+                    <StringItem index="66" value="1966"/>
+                    <StringItem index="67" value="1967"/>
+                    <StringItem index="68" value="1968"/>
+                    <StringItem index="69" value="1969"/>
+                    <StringItem index="70" value="1970"/>
+                    <StringItem index="71" value="1971"/>
+                    <StringItem index="72" value="1972"/>
+                    <StringItem index="73" value="1973"/>
+                    <StringItem index="74" value="1974"/>
+                    <StringItem index="75" value="1975"/>
+                    <StringItem index="76" value="1976"/>
+                    <StringItem index="77" value="1977"/>
+                    <StringItem index="78" value="1978"/>
+                    <StringItem index="79" value="1979"/>
+                    <StringItem index="80" value="1980"/>
+                    <StringItem index="81" value="1981"/>
+                    <StringItem index="82" value="1982"/>
+                    <StringItem index="83" value="1983"/>
+                    <StringItem index="84" value="1984"/>
+                    <StringItem index="85" value="1985"/>
+                    <StringItem index="86" value="1986"/>
+                    <StringItem index="87" value="1987"/>
+                    <StringItem index="88" value="1988"/>
+                    <StringItem index="89" value="1989"/>
+                    <StringItem index="90" value="1990"/>
+                    <StringItem index="91" value="1991"/>
+                    <StringItem index="92" value="1992"/>
+                    <StringItem index="93" value="1993"/>
+                    <StringItem index="94" value="1994"/>
+                    <StringItem index="95" value="1995"/>
+                    <StringItem index="96" value="1996"/>
+                    <StringItem index="97" value="1997"/>
+                    <StringItem index="98" value="1998"/>
+                    <StringItem index="99" value="1999"/>
+                    <StringItem index="100" value="2000"/>
+                    <StringItem index="101" value="2001"/>
+                    <StringItem index="102" value="2002"/>
+                    <StringItem index="103" value="2003"/>
+                    <StringItem index="104" value="2004"/>
+                    <StringItem index="105" value="2005"/>
+                    <StringItem index="106" value="2006"/>
+                    <StringItem index="107" value="2007"/>
+                    <StringItem index="108" value="2008"/>
+                    <StringItem index="109" value="2009"/>
+                    <StringItem index="110" value="2010"/>
+                    <StringItem index="111" value="2011"/>
+                    <StringItem index="112" value="2012"/>
+                    <StringItem index="113" value="2013"/>
+                    <StringItem index="114" value="2014"/>
+                    <StringItem index="115" value="2015"/>
+                    <StringItem index="116" value="2016"/>
+                    <StringItem index="117" value="2017"/>
+                    <StringItem index="118" value="2018"/>
+                    <StringItem index="119" value="2019"/>
+                    <StringItem index="120" value="2020"/>
+                    <StringItem index="121" value="2021"/>
+                    <StringItem index="122" value="2022"/>
+                    <StringItem index="123" value="2023"/>
+                    <StringItem index="124" value="2024"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="itemStateChanged" listener="java.awt.event.ItemListener" parameters="java.awt.event.ItemEvent" handler="jcb_a&#xf1;oBE1ItemStateChanged"/>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jcb_a&#xf1;oBE1ActionPerformed"/>
+              </Events>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_mesBE1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="12">
+                    <StringItem index="0" value="1"/>
+                    <StringItem index="1" value="2"/>
+                    <StringItem index="2" value="3"/>
+                    <StringItem index="3" value="4"/>
+                    <StringItem index="4" value="5"/>
+                    <StringItem index="5" value="6"/>
+                    <StringItem index="6" value="7"/>
+                    <StringItem index="7" value="8"/>
+                    <StringItem index="8" value="9"/>
+                    <StringItem index="9" value="10"/>
+                    <StringItem index="10" value="11"/>
+                    <StringItem index="11" value="12"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <Events>
+                <EventHandler event="itemStateChanged" listener="java.awt.event.ItemListener" parameters="java.awt.event.ItemEvent" handler="jcb_mesBE1ItemStateChanged"/>
+              </Events>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="jcb_horainicioBE1">
+              <Properties>
+                <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+                  <StringArray count="48">
+                    <StringItem index="0" value="00:00"/>
+                    <StringItem index="1" value="00:30"/>
+                    <StringItem index="2" value="01:00"/>
+                    <StringItem index="3" value="01:30"/>
+                    <StringItem index="4" value="02:00"/>
+                    <StringItem index="5" value="02:30"/>
+                    <StringItem index="6" value="03:00"/>
+                    <StringItem index="7" value="03:30"/>
+                    <StringItem index="8" value="04:00"/>
+                    <StringItem index="9" value="04:30"/>
+                    <StringItem index="10" value="05:00"/>
+                    <StringItem index="11" value="05:30"/>
+                    <StringItem index="12" value="06:00"/>
+                    <StringItem index="13" value="06:30"/>
+                    <StringItem index="14" value="07:00"/>
+                    <StringItem index="15" value="07:30"/>
+                    <StringItem index="16" value="08:00"/>
+                    <StringItem index="17" value="08:30"/>
+                    <StringItem index="18" value="09:00"/>
+                    <StringItem index="19" value="09:30"/>
+                    <StringItem index="20" value="10:00"/>
+                    <StringItem index="21" value="10:30"/>
+                    <StringItem index="22" value="11:00"/>
+                    <StringItem index="23" value="11:30"/>
+                    <StringItem index="24" value="12:00"/>
+                    <StringItem index="25" value="12:30"/>
+                    <StringItem index="26" value="13:00"/>
+                    <StringItem index="27" value="13:30"/>
+                    <StringItem index="28" value="14:00"/>
+                    <StringItem index="29" value="14:30"/>
+                    <StringItem index="30" value="15:00"/>
+                    <StringItem index="31" value="15:30"/>
+                    <StringItem index="32" value="16:00"/>
+                    <StringItem index="33" value="16:30"/>
+                    <StringItem index="34" value="17:00"/>
+                    <StringItem index="35" value="17:30"/>
+                    <StringItem index="36" value="18:00"/>
+                    <StringItem index="37" value="18:30"/>
+                    <StringItem index="38" value="19:00"/>
+                    <StringItem index="39" value="19:30"/>
+                    <StringItem index="40" value="20:00"/>
+                    <StringItem index="41" value="20:30"/>
+                    <StringItem index="42" value="21:00"/>
+                    <StringItem index="43" value="21:30"/>
+                    <StringItem index="44" value="22:00"/>
+                    <StringItem index="45" value="22:30"/>
+                    <StringItem index="46" value="23:00"/>
+                    <StringItem index="47" value="23:30"/>
+                  </StringArray>
+                </Property>
+              </Properties>
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel13">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Filtrado de datos por Fechas "/>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="jLabel16">
+              <Properties>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="48" style="0"/>
+                </Property>
+                <Property name="text" type="java.lang.String" value="Comparaci&#xf3;n de Valores"/>
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>
